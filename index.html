@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ремонт квартир в Рязани под ключ. Смета до начала работ, поэтапная оплата и гарантия 2 года.">
+  <title>Тёплый метр — ремонт квартир в Рязани</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Prata&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#top" aria-label="Тёплый метр, на главную"><span>Т</span>Тёплый метр</a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#services">Услуги</a><a href="#process">Как работаем</a><a href="#estimate">Стоимость</a>
+    </nav>
+    <a class="header-phone" href="tel:+74912000000"><small>Ежедневно, 9:00–20:00</small>+7 (4912) 00-00-00</a>
+    <button class="menu-button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-image" src="assets/hero-interior.png" alt="Современный интерьер квартиры после ремонта">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Ремонт квартир в Рязани</p>
+        <h1>Ремонт, в который<br><em>хочется вернуться</em></h1>
+        <p class="hero-text">Берём на себя весь путь — от замера и сметы до чистовой отделки. Фиксируем цену и сроки в договоре.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#estimate">Рассчитать стоимость <span>→</span></a>
+          <a class="text-link" href="#services">Посмотреть услуги ↓</a>
+        </div>
+      </div>
+      <div class="hero-facts">
+        <div><strong>7 лет</strong><span>ремонтируем квартиры</span></div>
+        <div><strong>2 года</strong><span>гарантии по договору</span></div>
+        <div><strong>0 ₽</strong><span>за выезд и замер</span></div>
+      </div>
+    </section>
+
+    <section class="section intro" id="services">
+      <div>
+        <p class="eyebrow dark">Что мы делаем</p>
+        <h2>Один подрядчик<br>на весь ремонт</h2>
+      </div>
+      <p class="lead">Не перекладываем организацию на заказчика. Сами составляем график, закупаем материалы и отвечаем за каждого мастера.</p>
+    </section>
+
+    <section class="services section">
+      <article class="service-card featured">
+        <span class="service-number">01</span>
+        <div><h3>Ремонт под ключ</h3><p>Полный цикл работ для новостройки или вторичного жилья.</p><strong>от 12 900 ₽/м²</strong></div>
+      </article>
+      <article class="service-card"><span class="service-number">02</span><div><h3>Косметический</h3><p>Обновим интерьер без сложной перепланировки.</p><strong>от 5 900 ₽/м²</strong></div></article>
+      <article class="service-card"><span class="service-number">03</span><div><h3>Ванная комната</h3><p>От демонтажа до сантехники и чистовой плитки.</p><strong>от 110 000 ₽</strong></div></article>
+      <article class="service-card"><span class="service-number">04</span><div><h3>Дизайн-проект</h3><p>Планировка, визуализация и рабочие чертежи.</p><strong>от 1 500 ₽/м²</strong></div></article>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="process-copy">
+        <p class="eyebrow dark">Понятный процесс</p>
+        <h2>Вы контролируете результат,<br>мы — всё остальное</h2>
+        <p>Отправляем фотоотчёты, заранее согласовываем закупки и принимаем оплату по завершённым этапам.</p>
+      </div>
+      <ol class="steps">
+        <li><span>01</span><div><h3>Знакомимся и замеряем</h3><p>Бесплатно приезжаем, обсуждаем задачу и делаем точный замер.</p></div></li>
+        <li><span>02</span><div><h3>Составляем смету</h3><p>Разбиваем работы и материалы по пунктам без скрытых расходов.</p></div></li>
+        <li><span>03</span><div><h3>Работаем по графику</h3><p>Закрепляем прораба и показываем прогресс на каждом этапе.</p></div></li>
+        <li><span>04</span><div><h3>Сдаём и гарантируем</h3><p>Убираем объект, подписываем акт и остаёмся на связи 2 года.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="estimate" id="estimate">
+      <div class="estimate-copy">
+        <p class="eyebrow">Предварительный расчёт</p>
+        <h2>Узнайте стоимость<br>вашего ремонта</h2>
+        <p>Ответьте на три вопроса — покажем ориентир и перезвоним, чтобы уточнить детали.</p>
+      </div>
+      <form class="estimate-form" id="estimateForm">
+        <label>Тип жилья<select name="type"><option>Новостройка</option><option>Вторичное жильё</option><option>Частный дом</option></select></label>
+        <label>Площадь, м²<input type="number" name="area" value="45" min="10" max="500" required></label>
+        <label>Как связаться<input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></label>
+        <label class="consent"><input type="checkbox" required checked> <span>Согласен на обработку данных</span></label>
+        <button class="button button-primary" type="submit">Получить расчёт <span>→</span></button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#top"><span>Т</span>Тёплый метр</a>
+    <p>Демонстрационный сайт для портфолио.<br>Название, цены и контакты вымышлены.</p>
+    <div><a href="tel:+74912000000">+7 (4912) 00-00-00</a><span>Рязань и Рязанская область</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
